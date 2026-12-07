@@ -1,0 +1,20 @@
+{
+  "name": "rel",
+  "package": "rel",
+  "version": "1.0.0",
+  "title": "مكتبة rel — مكتبة rel للغة APL للغة APL",
+  "description": "مكتبة rel للغة APL. كلمات عربية للغة APL تلف حزمة rel.",
+  "entry": "rel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rel"
+}
