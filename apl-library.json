@@ -3,7 +3,7 @@
  "package": "rel",
  "version": "1.0.0",
  "title": "مكتبة rel للغة APL",
- "description": "مكتبة rel للغة APL. كلمات عربية للغة APL تلف حزمة rel.",
+ "description": "مستمع أحداث للملفات بأسماء عربية: التسجيل والمراقبة.",
  "entry": "rel_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
